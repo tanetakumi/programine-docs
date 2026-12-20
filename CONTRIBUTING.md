@@ -43,7 +43,7 @@ sidebar: { order: 4 }
 
 リポジトリにアクセスできる編集者は、Pages CMS で作業ブランチを開き、「ガイド」から対象フォルダーと記事を選びます。変更を保存したら GitHub で Pull Request を作成してください。トップページは MDX のため GitHub で編集します。
 
-手動の画像は `public/images/` に置き、本文から `![画面の説明](/images/example.png)` の形で参照します。`public/screenshots/` は自動生成用です。アカウント情報やトークンが写っていないことを確認してください。
+手動の画像は `public/images/` に置き、本文から `![画面の説明](/images/example.png)` の形で参照します。`public/screenshots/` はデモの自動撮影用です。本番の CraftersHub や Programine を撮った画像は `src/assets/screenshots/` にあり、本文から相対パス（例 `../../../assets/screenshots/servers-ready.png`）で参照すると、ビルド時に WebP へ変換されます。アカウント情報やトークン、サーバーの IP アドレスが写っていないことを確認してください。IP は例示用の `203.0.113.10` に置き換えます。
 
 ## 確認する
 

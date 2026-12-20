@@ -6,12 +6,27 @@ prev: false
 next: false
 ---
 
-import { LinkCard, CardGrid, LinkButton } from '@astrojs/starlight/components'
+import { LinkCard, CardGrid, LinkButton, Steps } from '@astrojs/starlight/components'
+import editorBlocks from '../../assets/screenshots/editor-blocks.png'
+import { Image } from 'astro:assets'
 
 ゲームに参加した人にあいさつする。配信に届いたコメントでワールドを昼にする。Programine では、きっかけと動作をブロックでつないで、こんな仕組みを作れます。
 
 <LinkButton href="/guide/editor/" icon="right-arrow">はじめてのブロック</LinkButton>{' '}
 <LinkButton href="https://programine.craftershub.jp/" variant="secondary" icon="external">公開デモを開く</LinkButton>
+
+<Image src={editorBlocks} alt="Programine のエディタ。左にブロックのカテゴリが並び、作業エリアに「プレイヤーが参加したとき、メッセージ「サーバーへようこそ！」を送信」のブロックが置かれている" />
+
+## サーバーを借りて動かすまで
+
+<Steps>
+
+1. [CraftersHub でゲームを選んで注文](/servers/rent/)します。数分でサーバーの準備が終わります。
+2. サーバー一覧の[接続先をゲームに入力](/servers/connect/)して参加します。
+3. 同じ画面の「ブロックツール」で[ブロックを組み、「動かす」](/editor/deploy/)を押すと、すぐにゲームへ反映されます。
+4. 続きから遊びたいときは、終了前に[セーブを残します](/servers/saves/)。
+
+</Steps>
 
 ## やりたいことから探す
 

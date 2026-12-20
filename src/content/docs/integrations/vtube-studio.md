@@ -9,12 +9,22 @@ sidebar:
 
 VTube Studioのホットキー実行、表情の切替、入力パラメーターの設定、アイテム表示やモデル移動をブロックから操作できます。モデルのクリック・読み込み・ホットキー実行もイベントとして受信できます。プラグインのインストールは不要です。詳しくは[公式ガイド](https://programine.craftershub.jp/guides/vtube-studio/)を参照してください。
 
+「連携」→「VTube Studio」を開くと、次のブロックが並びます。
+
+- イベント: 「VTube Studio でモデルがクリックされたとき」「VTube Studio でモデルが読み込まれたとき」「VTube Studio でホットキーが押されたとき」（取り出す値: 「クリックされたモデル名」「読み込まれたモデル名」「押されたホットキー名」）
+- 操作: 「VTube Studio のホットキー … を実行する」「VTube Studio のモデルを … 秒かけて動かす」「VTube Studio の表情ファイル … にする」「VTube Studio の入力パラメーター … にして … 秒間保つ」など
+
+![「連携」→「VTube Studio」のブロック一覧。モデルのクリック・読み込み・ホットキーのイベント、ホットキーの実行、モデルの移動、表情ファイル、入力パラメーターの操作が並ぶ](../../../assets/screenshots/flyout-vtube.png)
+
 ## 準備と接続
 
 VTube StudioとProgramineのエディタを同じPCで開きます。Google ChromeまたはMicrosoft EdgeなどChromium系ブラウザを使用してください。VTube Studioの設定（歯車）でAPIを有効にし、APIポートを確認します。既定値は `8001` です。
 
 1. Programineのエディタで「連携」メニューから「VTube Studio」を開きます。
-2. APIポートを入力して「接続」を押します。
+2. 「ポート」欄にAPIポートを入力して「接続」を押します。ポートの初期値は `8001` です。
+
+![「VTube Studio 接続」ダイアログ。「ポート」欄の初期値は 8001 で、「説明ページ」と「接続」のボタンがある](../../../assets/screenshots/integration-vtube-studio.png)
+
 3. 初回はVTube Studioに許可ポップアップが表示されるので「許可」を選びます。次回以降は保存された許可情報で認証されます。
 4. 接続ダイアログの「ブロックで使える名前」を開きます。ホットキー、表情ファイル、アイテム、入力パラメーターをクリックしてコピーし、ブロックに貼り付けます。
 
