@@ -1,23 +1,41 @@
 ---
 title: ゲームや Bot を選ぶ
-description: Programine の実行先から、作りたいゲーム連携や Bot に合うものを選ぶ方法を紹介します。
+description: 15 種類の実行先を、作りたい仕組みから選びます。
 sidebar: { order: 3 }
 ---
 
-Programine のブロックは、選んだ実行先に応じてゲームサーバーや Bot で動きます。実行先ごとに使えるイベントや操作が異なるため、作りたいことと対象サービスに合わせて選びます。
+「実行ターゲット」は、組んだブロックがどこで動くかを決める設定です。例えば「チャットに返事をする」場合でも、Discord のメッセージと Minecraft のチャットでは、入口になるイベントが違います。
 
-## ゲームサーバーで使う
+公開デモでは「設定」→「実行ターゲット」で切り替えます。編集途中なら先に保存しましょう。実際に動かす場合は、使えるサーバーの種類も確認します。ここにあるのはエディタの対応先で、レンタルできるゲームは [CraftersHub の一覧](https://www.craftershub.jp/)で確認してください。
 
-ゲーム内のチャットやイベントに反応させたい場合は、対象ゲームに対応する実行先を選びます。Minecraft、Palworld、Valheim、Terraria などに対応しています。ゲームの種類やサーバー構成によって、使えるイベントや操作は異なります。
+## Minecraft の場合
 
-## Bot を作る
+| やりたいこと | 選ぶ実行先 |
+| --- | --- |
+| Java 版でプレイヤーの参加に反応する | [Paper](/minecraft/paper/) |
+| Java 版の標準サーバーや MOD 環境にコマンドを送る | [Vanilla・Fabric・Forge・NeoForge](/minecraft/vanilla/) |
+| 統合版の専用サーバーで動かす | [Bedrock](/minecraft/bedrock/) |
+| Bot に歩かせたり、ブロックを置かせたりする | [Builder](/minecraft/builder/) |
+| 複数のサーバーをつなぐ入口で接続を扱う | [Velocity](/minecraft/velocity/) |
 
-Discord や Slack のメッセージに応答する Bot を作る場合は、それぞれの実行先を選びます。Minecraft Java Edition の世界に参加して動く Bot を作りたい場合は Minecraft Builder が候補です。
+迷ったら[実行先の比較](/minecraft/choose/)で、サーバーの種類を確認してください。
 
-## 選ぶときのポイント
+## チャットに反応する Bot
 
-- 対象のゲームまたはサービスが実行先にあるか確認します。
-- 反応させたいイベントと実行したい操作が、その実行先で使えるか確認します。
-- 必要なアカウントやサーバーの準備は、実行先の説明を確認します。
+- [Discord のメッセージ](/bots/discord/)と[スラッシュコマンド](/bots/discord-commands/)は、入力方法に合わせて使い分けます。
+- [Slack](/bots/slack/) ではチャンネルでのメンションと DM で呼び出す方法を紹介します。
 
-まずは[エディタを試す](/guide/editor/)でブロックの組み立て方を試せます。Programine の概要は[Programine とは](/guide/overview/)を参照してください。
+## その他のゲーム
+
+各ページに、そのゲームで試せる最初の作例と動作の確認方法があります。
+
+| 実行先 | 最初の作例 |
+| --- | --- |
+| [7 Days to Die](/games/sdtd/) | 特定のチャットにだけ返事をする |
+| [ARK: Survival Ascended](/games/ark-asa/) | サーバーに入ったプレイヤーにあいさつする |
+| [Core Keeper](/games/corekeeper/) | 新しく参加した人だけに案内を送る |
+| [FiveM](/games/fivem/) | 街に入った人の画面に通知を出す |
+| [Palworld](/games/palworld/) | 夜になったら朝にする |
+| [Rust](/games/rust/) | 参加した人にメッセージを送る |
+| [Terraria](/games/terraria/) | 昼と夜の切り替わりを知らせる |
+| [Valheim](/games/valheim/) | 参加を全員の画面中央に表示する |

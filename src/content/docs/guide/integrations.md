@@ -20,8 +20,14 @@ OBS と WebHID 対応機器は、エディタからローカル接続して操�
 
 | やりたいこと | 手順 |
 | --- | --- |
-| 配信コメントに反応する | [わんコメ](https://programine.craftershub.jp/guides/onecomme/) |
-| 配信画面を操作する | [OBS](https://programine.craftershub.jp/guides/obs/) |
-| アバターの動きと連動する | [VRChat](https://programine.craftershub.jp/guides/vrchat/) |
-| モデルの表情を変える | [VTube Studio](https://programine.craftershub.jp/guides/vtube-studio/) |
-| 対応する機器と通信する | [WebHID](https://programine.craftershub.jp/guides/webhid/) |
+| 配信コメントに反応する | [わんコメ](/integrations/onecomme/) |
+| 配信画面を操作する | [OBS](/integrations/obs/) |
+| アバターの動きと連動する | [VRChat](/integrations/vrchat/) |
+| モデルの表情を変える | [VTube Studio](/integrations/vtube-studio/) |
+| 対応する機器と通信する | [WebHID](/integrations/webhid/) |
+
+## 連携を組み合わせる
+
+[コメントでゲームを昼にする](/recipes/chat/)作例は、実際に配信しなくても試せます。次は[ギフトで OBS を更新する](/recipes/gift/)か、[モデルのクリックで合図する](/recipes/avatar/)作例に進みましょう。
+
+機器と接続しているタブは開いたままにします。同じ実行先を別タブで開いて接続した場合、どちらのタブが連携を担当しているかを確認してください。接続表示があるのに動かないときは[連携のトラブルシューティング](/integrations/troubleshooting/)を参照してください。

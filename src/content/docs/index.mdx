@@ -1,25 +1,35 @@
 ---
 title: Programine ガイド
-description: ブロックをつないでゲームや Bot を動かす、Programine の日本語ガイド。
-template: splash
-hero:
-  title: Programine ガイド
-  tagline: ゲームに参加したら、あいさつを送る。配信にコメントが来たら、ゲームの中でイベントを起こす。ブロックをつないで、あなたのアイデアを形にしましょう。
-  actions:
-    - text: エディタを試す
-      link: /guide/editor/
-      icon: right-arrow
-    - text: 公開デモを開く
-      link: https://programine.craftershub.jp/
-      variant: minimal
-      icon: external
+description: ゲームや Bot をブロックで動かすための日本語ドキュメント。公開デモの操作から、外部連携やサーバーの管理まで。
+tableOfContents: false
+prev: false
+next: false
 ---
 
-import { LinkCard, CardGrid } from '@astrojs/starlight/components'
+import { LinkCard, CardGrid, LinkButton } from '@astrojs/starlight/components'
+
+ゲームに参加した人にあいさつする。配信に届いたコメントでワールドを昼にする。Programine では、きっかけと動作をブロックでつないで、こんな仕組みを作れます。
+
+<LinkButton href="/guide/editor/" icon="right-arrow">はじめてのブロック</LinkButton>{' '}
+<LinkButton href="https://programine.craftershub.jp/" variant="secondary" icon="external">公開デモを開く</LinkButton>
+
+## やりたいことから探す
 
 <CardGrid>
-  <LinkCard title="Programine とは" href="/guide/overview/" description="イベントと処理を組み合わせる仕組みを知る" />
-  <LinkCard title="ゲームや Bot を選ぶ" href="/guide/games/" description="Minecraft や Discord など、作った処理を動かす場所を選ぶ" />
-  <LinkCard title="外部サービスと連携する" href="/guide/integrations/" description="わんコメや OBS などの接続手順を調べる" />
-  <LinkCard title="ガイドに寄稿する" href="https://github.com/tanetakumi/programine-docs/blob/main/CONTRIBUTING.md" description="記事を直したり、自分の作例を紹介したりする" />
+  <LinkCard title="エディタを覚える" href="/editor/demo/" description="画面の見方、サンプルの読み込み、保存と実行" />
+  <LinkCard title="ブロックを組み立てる" href="/blocks/events/" description="イベント、条件分岐、変数、リスト、関数" />
+  <LinkCard title="Minecraft で作る" href="/minecraft/choose/" description="Paper、Vanilla、Bedrock、Builder、Velocity の選び方" />
+  <LinkCard title="ゲームや Bot を選ぶ" href="/guide/games/" description="Discord、Slack、Palworld など、実行先ごとの作例" />
+  <LinkCard title="配信とつなぐ" href="/guide/integrations/" description="わんコメ、OBS、VRChat、VTube Studio、WebHID" />
+  <LinkCard title="サーバーを使う" href="/servers/rent/" description="ゲームの注文、接続、セーブ、復元と公開" />
 </CardGrid>
+
+## 手を動かして試す
+
+- [配信せずに、コメントで Minecraft を昼にする](/recipes/chat/)
+- [ギフトが届いたら OBS にお礼を出す](/recipes/gift/)
+- [モデルをクリックして、ゲームの参加者に合図する](/recipes/avatar/)
+
+## 困ったとき・記事を直したいとき
+
+[よくある質問](/guide/faq/)から症状を探せます。作例の追加や手順の訂正は[寄稿ガイド](https://github.com/tanetakumi/programine-docs/blob/main/CONTRIBUTING.md)をご覧ください。

@@ -1,28 +1,50 @@
 # 寄稿ガイド
 
-ガイド記事は `src/content/docs/guide/` に Markdown で追加してください。Astro Starlight が `guide` 以下の記事からサイドバーを自動生成します。ファイルには `title`、`description` を frontmatter に書き、本文を続けます。
+記事の下の「このページを編集」リンクから、GitHub のブラウザ上で修正を提案できます。変更内容を確認して Pull Request を作成してください。本文だけの修正に開発環境は不要です。
+
+## 新しい記事を追加する
+
+`src/content/docs/` の中で、目的に合うフォルダーに Markdown ファイルを追加します。ファイル名は小文字の英数字とハイフンを使います。
+
+| フォルダー | 記事の内容 |
+| --- | --- |
+| guide | 初めて使う人への案内・FAQ |
+| editor | エディタ、保存、実行 |
+| blocks | ブロックの使い方 |
+| recipes | 目的別の作例 |
+| minecraft | Minecraft の実行先 |
+| bots | Discord、Slack |
+| games | その他のゲーム |
+| integrations | アプリや機器との接続 |
+| servers | サーバー利用とデータ管理 |
+
+例えば `recipes/welcome.md` は `/recipes/welcome/` に掲載されます。サイドバーは自動生成されます。順序を指定する場合だけ `sidebar` を設定します。
 
 ```md
 ---
-title: 記事タイトル
-description: 記事の内容を短く説明します。
+title: 参加者にあいさつする
+description: Minecraft Paper で参加者だけにメッセージを送ります。
+sidebar: { order: 4 }
 ---
 
-本文を書きます。
+完成すると何が起きるか、最初に一文で書きます。
+
+## 準備
+実行先、必要なアプリ、デモで試せる範囲を書きます。
+
+## ブロックを組む
+実際の表示名を使い、手順を順番に書きます。
+
+## 動作を確認する
+試す入力と期待する結果を示します。
 ```
 
-## GitHub から寄稿する
+## Pages CMS を使う
 
-1. リポジトリを fork し、記事用のブランチを作成します。
-2. `src/content/docs/guide/` に記事を追加または編集します。
-3. 変更を commit して fork に push し、元リポジトリへ Pull Request（PR）を作成します。
-4. レビューの指摘を反映し、マージ後の公開を確認します。
+リポジトリにアクセスできる編集者は、Pages CMS で作業ブランチを開き、「ガイド」から対象フォルダーと記事を選びます。変更を保存したら GitHub で Pull Request を作成してください。トップページは MDX のため GitHub で編集します。
 
-## Pages CMS から寄稿する
+手動の画像は `public/images/` に置き、本文から `![画面の説明](/images/example.png)` の形で参照します。`public/screenshots/` は自動生成用です。アカウント情報やトークンが写っていないことを確認してください。
 
-1. Pages CMS でこの GitHub リポジトリと編集対象ブランチを開きます。
-2. 「ガイド」の記事を選んで編集するか、新しい記事を作成します。
-3. タイトル、説明、本文を入力し、保存します。保存すると選択中のブランチに commit されます。
-4. 変更をレビューしてもらう場合は、作業ブランチで保存して Pull Request を作成します。公開ブランチへ直接保存した場合は、サイトのビルド後に公開されます。
+## 確認する
 
-画像は CMS の画像ライブラリから `public/images/` に追加できます。記事内では `/images/ファイル名.png` のような公開パスを使います。`public/screenshots/` は自動生成画像用のため、手動アップロード先にしないでください。
+GitHub Actions がビルドと内部リンクの確認を行います。ローカルでは `pnpm build` の後に `python3 scripts/check-links.py` を実行できます。レビュー時はデモと本体の違い、保存と実行の違い、データの上書きや削除が起きる手順の注意書きも確認してください。

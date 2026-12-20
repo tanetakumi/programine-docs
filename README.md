@@ -2,7 +2,7 @@
 
 [公開サイト](https://programine-docs.tanetakumi.workers.dev/) ・ [記事の書き方](CONTRIBUTING.md)
 
-日本語の利用者ガイドです。記事は `src/content/docs/guide/` の Markdown、トップは `src/content/docs/index.mdx` で管理します。Astro Starlight がナビゲーションと検索索引を生成します。
+日本語の利用者ガイドです。記事は `src/content/docs/` の Markdown、トップは `src/content/docs/index.mdx` で管理します。Astro Starlight がナビゲーションと検索索引を生成します。
 
 ## ローカルで確認
 
@@ -28,6 +28,6 @@ pnpm screenshots
 
 ## 公開
 
-GitHub Actions は PR と main への push でビルドします。自動公開を有効にするには、リポジトリの Actions Secrets に公開用の `CLOUDFLARE_API_TOKEN` と `CLOUDFLARE_ACCOUNT_ID` を登録し、Actions Variables の `DEPLOY_DOCS` を `true` に設定します。公開処理は main への push 時のみ実行します。手動公開は Cloudflare に認証済みの環境で `pnpm run deploy` を実行します。
+GitHub Actions は PR と main への push でビルドし、内部リンクと画像の参照先を確認します。自動公開を有効にするには、リポジトリの Actions Secrets に公開用の `CLOUDFLARE_API_TOKEN` と `CLOUDFLARE_ACCOUNT_ID` を登録し、Actions Variables の `DEPLOY_DOCS` を `true` に設定します。公開処理は main への push 時のみ実行します。手動公開は Cloudflare に認証済みの環境で `pnpm run deploy` を実行します。
 
 Pages CMS は GitHub アプリでこのリポジトリへのアクセスを許可すると、ルートの `.pages.yml` を読み込みます。
