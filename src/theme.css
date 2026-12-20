@@ -1,0 +1,11 @@
+:root {
+  --sl-color-accent-low: #1c2452;
+  --sl-color-accent: #586aff;
+  --sl-color-accent-high: #bac6ff;
+}
+:root[data-theme='light'] {
+  --sl-color-accent-low: #e1e8ff;
+  --sl-color-accent: #354bda;
+  --sl-color-accent-high: #203083;
+}
+.hero h1 { text-wrap: balance; }

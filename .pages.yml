@@ -1,0 +1,35 @@
+media:
+  input: public/images
+  output: /images
+  categories: [image]
+
+content:
+  - name: guide
+    label: ガイド
+    type: collection
+    path: src/content/docs/guide
+    filename: "{primary}.md"
+    view:
+      fields: [title, description]
+    fields:
+      - name: title
+        label: タイトル
+        type: string
+        required: true
+      - name: description
+        label: 説明
+        type: text
+        required: true
+      - name: sidebar
+        label: サイドバー
+        type: object
+        fields:
+          - name: order
+            label: 表示順
+            type: number
+      - name: body
+        label: 本文
+        type: rich-text
+        options:
+          format: markdown
+          media: true

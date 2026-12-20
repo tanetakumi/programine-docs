@@ -1,0 +1,16 @@
+import { defineConfig } from 'astro/config'
+import starlight from '@astrojs/starlight'
+
+const repo = 'https://github.com/tanetakumi/programine-docs'
+export default defineConfig({
+  site: 'https://programine-docs.tanetakumi.workers.dev',
+  integrations: [starlight({
+    title: 'Programine Docs',
+    defaultLocale: 'root',
+    locales: { root: { label: '日本語', lang: 'ja' } },
+    social: [{ icon: 'github', label: 'GitHub', href: repo }],
+    editLink: { baseUrl: repo + '/edit/main/' },
+    sidebar: [{ label: 'ガイド', items: [{ autogenerate: { directory: 'guide' } }] }],
+    customCss: ['./src/theme.css'],
+  })],
+})

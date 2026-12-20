@@ -1,0 +1,25 @@
+---
+title: Programine ガイド
+description: ブロックをつないでゲームや Bot を動かす、Programine の日本語ガイド。
+template: splash
+hero:
+  title: Programine ガイド
+  tagline: ゲームに参加したら、あいさつを送る。配信にコメントが来たら、ゲームの中でイベントを起こす。ブロックをつないで、あなたのアイデアを形にしましょう。
+  actions:
+    - text: エディタを試す
+      link: /guide/editor/
+      icon: right-arrow
+    - text: 公開デモを開く
+      link: https://programine.craftershub.jp/
+      variant: minimal
+      icon: external
+---
+
+import { LinkCard, CardGrid } from '@astrojs/starlight/components'
+
+<CardGrid>
+  <LinkCard title="Programine とは" href="/guide/overview/" description="イベントと処理を組み合わせる仕組みを知る" />
+  <LinkCard title="ゲームや Bot を選ぶ" href="/guide/games/" description="Minecraft や Discord など、作った処理を動かす場所を選ぶ" />
+  <LinkCard title="外部サービスと連携する" href="/guide/integrations/" description="わんコメや OBS などの接続手順を調べる" />
+  <LinkCard title="ガイドに寄稿する" href="https://github.com/tanetakumi/programine-docs/blob/main/CONTRIBUTING.md" description="記事を直したり、自分の作例を紹介したりする" />
+</CardGrid>
