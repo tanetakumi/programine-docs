@@ -1,6 +1,6 @@
 # Programine Docs
 
-[公開サイト](https://programine-docs.tanetakumi.workers.dev/) ・ [記事の書き方](CONTRIBUTING.md)
+[公開サイト](https://docs.craftershub.jp/) ・ [記事の書き方](CONTRIBUTING.md)
 
 日本語の利用者ガイドです。記事は `src/content/docs/` の Markdown、トップは `src/content/docs/index.mdx` で管理します。Astro Starlight がナビゲーションと検索索引を生成します。
 

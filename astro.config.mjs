@@ -15,7 +15,7 @@ const sections = [
 ]
 
 export default defineConfig({
-  site: 'https://programine-docs.tanetakumi.workers.dev',
+  site: 'https://docs.craftershub.jp',
   integrations: [starlight({
     title: 'Programine Docs',
     defaultLocale: 'root',
