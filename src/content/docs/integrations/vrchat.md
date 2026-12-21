@@ -7,26 +7,46 @@ sidebar:
 
 ## できること
 
-VRCOSCのProgramineモジュールを介して、入退室、インスタンス移動、音声認識、アバター変更やパラメーターのイベントを受信できます。パラメーター設定、チャットボックス表示、ジャンプ、ミュート、移動もブロックから実行できます。手順は[公式ガイド](https://programine.craftershub.jp/guides/vrchat/)を参照してください。
+VRCOSCのProgramineモジュールを使い、VRChatの入退室、インスタンス移動、音声認識、アバター変更、アバターパラメーターなどのイベントを受信できます。また、パラメーター設定、チャットボックスへの表示、ジャンプ、ミュート、移動などの操作をProgramineのブロックから実行できます。
 
-## 準備とモジュール導入
+## 対応環境
 
-Windows PC版VRChatとVRCOSCが必要です。VRCOSCをインストールし、一度起動します。公式ガイドからビルド済みの `ProgramineModules.dll` をダウンロードします。VRChatのAction Menuで「Options」→「OSC」→「Enabled」をオンにしてください。
+- WindowsのPC版VRChat（Quest単体では使えません）
+- VRChatと同じPCで動くVRCOSCと、Programineエディタを開いたブラウザー
 
-エクスプローラーのアドレス欄に `%AppData%\VRCOSC\packages\local` と入力します。フォルダーがなければ作成し、DLLをコピーします。VRCOSCを起動し、Programineモジュールを有効にして開始してください。VRChatを起動するとモジュールは自動で開始します。
+## ダウンロード
 
-## 接続と確認
+:::tip[必要なファイル]
+- [モジュールをダウンロード（ProgramineModules.dll）](https://programine.craftershub.jp/downloads/ProgramineModules.dll)（ビルドや開発ツールのインストールは不要です）
+- [VRCOSC 本体をダウンロード（GitHub Releases）](https://github.com/VolcanicArts/VRCOSC/releases)（VRCOSCが未導入の場合）
+:::
 
-1. Programineのエディタで「連携」メニューから「VRChat」を開き、「接続」を押します。接続ダイアログに入力欄はありません。
+## 導入と接続手順
+
+1. VRCOSCが未導入の場合は、上のリンクからインストーラーを取得してインストールし、一度起動します。
+2. 上のリンクから `ProgramineModules.dll` をダウンロードします。
+3. VRChatのAction Menuで「Options」→「OSC」→「Enabled」をオンにします。
+4. エクスプローラーのアドレス欄に `%AppData%\VRCOSC\packages\local` と入力し、`ProgramineModules.dll` をそこへコピーします。フォルダーがなければ作成してください。
+5. VRCOSCを起動します。VRCOSCを起動したままDLLを追加した場合は、デバッグ設定の「モジュールをディスクから再読み込み」を押します。
+6. VRCOSCで `Programine` モジュールを有効にし、モジュールを開始します（VRChatを起動すると自動で始まります）。
+7. Programineのエディタで「連携」メニューから「VRChat」を開き、「接続」を押します。接続ダイアログに入力欄はありません。
 
 ![「VRChat 接続」ダイアログ。入力欄はなく、「説明ページ」と「接続」のボタンだけがある](../../../assets/screenshots/integration-vrchat.png)
 
-2. アバターパラメーターを受信する場合は、受信ブロックに対象のパラメーター名を入力して有効にします。名前を書いたものだけが届きます。
-3. 操作ブロックを置いて実行します。たとえば「チャットボックスに送信」ではVRCOSCのChatBoxにProgramineモジュールの `Message` イベントをクリップとして追加します。表示は144文字までです。
-4. 接続ログにイベントが届き、操作がVRChatに反映されることを確認します。
+8. チャットボックスに表示するブロックを使う場合は、VRCOSCのChatBoxで `Programine` モジュールの `Message` イベントをクリップに追加します。
 
-音声認識イベントを使うにはVRCOSC側で音声認識を有効にします。
+接続ダイアログのログにイベントが届き、操作ブロックがVRChatに反映されることを確認してください。
 
-## 切断とトラブル
+## 動作のポイント
 
-エディタの接続ダイアログで「切断」を押します。モジュールを更新するときはVRCOSCを終了してからDLLを置き換えます。接続できない場合は、VRChatのOSCが有効か、VRCOSCでモジュールが開始しているか、VRChatとVRCOSCが同じPCかを確認してください。モジュールを追加したのにVRCOSCを起動したままの場合は、デバッグ設定の「モジュールをディスクから再読み込み」を実行します。チャットボックスに出ない場合はChatBoxのクリップ設定を確認してください。
+- **アバターパラメーター受信:** 編集中の有効な受信ブロックに名前を書いたパラメーターだけが届きます。
+- **音声認識イベント:** 自分が話した言葉を聞き取ったときのイベントは、VRCOSC側で音声認識を有効にしたときだけ届きます。
+- **チャットボックスの文字数:** VRChatに表示されるチャットボックスは144文字までです。
+
+## 更新・切断とトラブル
+
+- **切断する:** エディタの接続ダイアログで「切断」を押します。
+- **モジュールを更新する:** VRCOSCを終了してから、このページの新しい `ProgramineModules.dll` で `%AppData%\VRCOSC\packages\local` 内のファイルを上書きします。
+- **接続できない場合:** VRChatのOSCが有効か、VRCOSCで `Programine` モジュールが開始しているか、VRChat・VRCOSC・ブラウザーが同じPCで動いているかを確認してください。他のアプリがポート `18766` を使用しているとモジュールの開始が失敗するため、VRCOSCのログも確認してください。
+- **モジュールが表示されない場合:** VRCOSCを起動したままDLLを配置した場合は、デバッグ設定の「モジュールをディスクから再読み込み」を実行してください。
+- **チャットボックスに出ない場合:** VRCOSCのChatBoxに `Programine` モジュールの `Message` イベントがクリップとして追加されているか確認してください。
