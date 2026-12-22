@@ -22,7 +22,7 @@ sidebar: { order: 5 }
 | --- | --- |
 | デモのブロック | 同じブラウザで[「開く」](/editor/local/) |
 | 本体のプロジェクト | 同じアカウントで[「自分のプロジェクト」](/editor/projects/) |
-| ゲームの続き | CraftersHub の[マイデータ](/servers/saves/) |
+| ゲームの続き | CraftersHub の[マイページのセーブ](/servers/saves/) |
 | 設定変更前の状態 | 管理コンソールの[バックアップ](/servers/backups/) |
 
 ## 配信コメントは届くのに反応しません
