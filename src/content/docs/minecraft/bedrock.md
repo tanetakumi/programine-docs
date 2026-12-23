@@ -1,23 +1,23 @@
 ---
-title: Bedrockでプレイヤーイベントを使う
-description: Bedrock Dedicated Serverで参加イベントに反応してメッセージを送る方法です。
+title: Bedrock でプレイヤーイベントを使う
+description: Bedrock Dedicated Server で参加イベントに反応してメッセージを送る方法です。
 sidebar:
   order: 4
 ---
 
-## Bedrockの特徴
+## Bedrock の特徴
 
-Bedrock実行先はBedrock Dedicated Server向けです。参加・退出、チャット、ブロック設置や破壊などのイベントを受け取り、プレイヤーやワールドを操作できます。Java版向けPaperのブロックとは別の構成です。
+Bedrock 実行先は Bedrock Dedicated Server 向けです。参加・退出、チャット、ブロック設置や破壊などのイベントを受け取り、プレイヤーやワールドを操作できます。Java 版向け Paper のブロックとは別の構成です。
 
 ## 建築配信の看板を自動で切り替える
 
 ブロック設置イベントで「建築中」、破壊イベントで「作り直し中」と [OBS](/integrations/obs/) のテキストを変えます。置いてから取り壊すだけで両方の動きを試せます。
 
-連続で置くと毎回更新されます。[変数](/blocks/variables/) に前の表示を残し、違うときだけ更新しましょう。複数人で作る場合は最後に操作した人の状態が看板に出ます。
+連続で置くと毎回更新されます。[変数](/blocks/variables/) に前の表示を残し、違うときだけ更新します。複数人で作る場合は最後に操作した人の状態が看板に出ます。
 
 ## 参加時にメッセージを送る
 
-1. Bedrock実行先でBlocklyスクリプトを作ります。
+1. Bedrock 実行先で Blockly スクリプトを作ります。
 2. 「プレイヤー」カテゴリの「プレイヤーが参加したとき」イベントを置きます。
 3. イベントの「実行」に「プレイヤーにメッセージを送信」を接続します。
 4. 宛先にはイベントの「プレイヤー」を指定し、本文を「ようこそ！」にします。
@@ -33,6 +33,6 @@ Bedrock実行先はBedrock Dedicated Server向けです。参加・退出、チ�
 
 ## うまく動かないとき
 
-実行先がBedrock Dedicated Serverになっているか、保存したスクリプトが有効かを確認します。イベントの「実行」に送信ブロックが接続されているか、送信先がイベントのプレイヤーかも見直してください。Paper向けのブロックはBedrockでは使えません。Java版なら[Paper](/minecraft/paper/)または[Vanilla](/minecraft/vanilla/)を参照します。
+実行先が Bedrock Dedicated Server になっているか、保存したスクリプトが有効かを確認します。イベントの「実行」に送信ブロックが接続されているか、送信先がイベントのプレイヤーかも見直してください。Paper 向けのブロックは Bedrock では使えません。Java 版なら [Paper](/minecraft/paper/) または [Vanilla](/minecraft/vanilla/) を参照します。
 
 実際のゲームで確認するときは[本体の「動かす」](/editor/deploy/)で反映します。公開デモでは実サーバーに接続しません。
