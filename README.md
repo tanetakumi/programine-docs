@@ -24,9 +24,9 @@ pnpm --dir ../programine/workers/programine-demo build
 pnpm screenshots
 ```
 
-ビルド済みデモを一時的に localhost で配信し、Orca の新規タブで初期画面を撮影します。`ORCA_CLI_COMMAND` 未設定時は `orca-ide` を使います。記事から参照している `public/screenshots/editor.png` が置き換わります。画像の差分を確認してから PR に含めてください。
+ビルド済みデモを一時的に localhost で配信し、Orca の新規タブで初期画面を撮影して WebP へ変換します。`ORCA_CLI_COMMAND` 未設定時は `orca-ide` を使います。記事から参照している `src/assets/demo/editor.webp` が置き換わります。画像の差分を確認してから PR に含めてください。
 
-本番の画面（`src/assets/screenshots/`）は、管理者アカウントでログインした Orca の内蔵ブラウザで 1280×800 にして撮影しています。撮影前に、接続先の IP アドレス、限定公開のゲーム、管理者だけに表示されるメニューを隠してください。
+スクリーンショットや写真は用途別に `src/assets/` 以下（`portal/`・`editor/`・`demo/`・`apps/`）へ配置し、`pnpm images` で横幅 1280px 以内の WebP に揃えます。本番の画面は、管理者アカウントでログインした Orca の内蔵ブラウザで 1280×800 にして撮影しています。撮影前に、接続先の IP アドレス、限定公開のゲーム、管理者だけに表示されるメニューを隠してください。
 
 ## 公開
 

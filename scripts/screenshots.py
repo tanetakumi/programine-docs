@@ -5,12 +5,12 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from shutil import copyfile
-from subprocess import check_output
+from subprocess import check_call, check_output
 from threading import Thread
 
 root = Path(__file__).resolve().parents[1]
 demo = root.parent / "programine/workers/programine-demo/dist"
-output = root / "public/screenshots/editor.png"
+output = root / "src/assets/demo/editor.png"
 
 
 def orca(*args):
@@ -32,8 +32,9 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, dir
             raise RuntimeError("撮影対象の URL が異なります")
         orca("wait", "--page", page, "--timeout", "900")  # 入場アニメーション
         shot = orca("screenshot", "--page", page)
-        output.parent.mkdir(exist_ok=True)
+        output.parent.mkdir(parents=True, exist_ok=True)
         copyfile(shot["path"], output)
+        check_call(["node", str(root / "scripts/optimize-images.mjs"), str(output)], cwd=root)
     finally:
         orca("tab", "close", "--page", page)
         server.shutdown()

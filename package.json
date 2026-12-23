@@ -5,6 +5,7 @@
   "packageManager": "pnpm@10.33.4",
   "scripts": {
     "dev": "astro dev",
+    "images": "node scripts/optimize-images.mjs",
     "screenshots": "python3 scripts/screenshots.py",
     "build": "astro build",
     "preview": "astro preview",

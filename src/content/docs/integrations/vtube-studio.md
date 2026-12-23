@@ -16,7 +16,7 @@ VTube Studioのホットキー実行、表情のON/OFF、入力パラメータ�
 - イベント: 「VTube Studio でモデルがクリックされたとき」「VTube Studio でモデルが読み込まれたとき」「VTube Studio でホットキーが押されたとき」（取り出す値: 「クリックされたモデル名」「読み込まれたモデル名」「押されたホットキー名」）
 - 操作: 「VTube Studio のホットキー … を実行する」「VTube Studio のモデルを … 秒かけて動かす」「VTube Studio の表情ファイル … にする」「VTube Studio の入力パラメーター … にして … 秒間保つ」など
 
-![「連携」→「VTube Studio」のブロック一覧。モデルのクリック・読み込み・ホットキーのイベント、ホットキーの実行、モデルの移動、表情ファイル、入力パラメーターの操作が並ぶ](../../../assets/screenshots/flyout-vtube.png)
+![「連携」→「VTube Studio」のブロック一覧。モデルのクリック・読み込み・ホットキーのイベント、ホットキーの実行、モデルの移動、表情ファイル、入力パラメーターの操作が並ぶ](../../../assets/editor/flyout-vtube.webp)
 
 ## 対応環境
 
@@ -31,7 +31,7 @@ VTube Studioのホットキー実行、表情のON/OFF、入力パラメータ�
 
 3. Programineのエディタで「連携」メニューから「VTube Studio」を開き、ポートを入力して「接続」を押します。
 
-![「VTube Studio 接続」ダイアログ。「ポート」欄の初期値は 8001 で、「説明ページ」と「接続」のボタンがある](../../../assets/screenshots/integration-vtube-studio.png)
+![「VTube Studio 接続」ダイアログ。「ポート」欄の初期値は 8001 で、「説明ページ」と「接続」のボタンがある](../../../assets/editor/integration-vtube-studio.webp)
 
 4. 初回はVTube Studioにプラグインの許可を求めるポップアップが出ます。「許可」を押すと接続が完了します。許可の情報はこのブラウザーに保存され、次回からは自動で認証されます。
 <!-- photo: vtube-allow -->

@@ -16,7 +16,7 @@ OBS と WebHID 対応機器は、エディタからローカル接続して操�
 
 エディタの「連携」メニューから使いたいサービスを開き、画面の案内に沿って接続します。メニューには OBS、HID、ワンコメ、VRChat、VTube Studio が並びます。サービスによっては、対応プラグインやモジュールのインストール、対象アプリの起動が必要です。接続手順と配布物は各連携のガイドを確認してください。
 
-![「連携」メニューを開いた画面。OBS、HID、ワンコメ、VRChat、VTube Studio の項目が並んでいる](../../../assets/screenshots/editor-integrations-menu.png)
+![「連携」メニューを開いた画面。OBS、HID、ワンコメ、VRChat、VTube Studio の項目が並んでいる](../../../assets/editor/integrations-menu.webp)
 
 利用できるブロックや連携先は実行先によって異なります。[ゲームや Bot の選び方](/guide/games/)もあわせて確認してください。
 

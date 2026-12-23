@@ -31,7 +31,7 @@ VRCOSCのProgramineモジュールを使い、VRChatの入退室、インスタ�
 6. VRCOSCで `Programine` モジュールを有効にし、モジュールを開始します（VRChatを起動すると自動で始まります）。
 7. Programineのエディタで「連携」メニューから「VRChat」を開き、「接続」を押します。接続ダイアログに入力欄はありません。
 
-![「VRChat 接続」ダイアログ。入力欄はなく、「説明ページ」と「接続」のボタンだけがある](../../../assets/screenshots/integration-vrchat.png)
+![「VRChat 接続」ダイアログ。入力欄はなく、「説明ページ」と「接続」のボタンだけがある](../../../assets/editor/integration-vrchat.webp)
 
 8. チャットボックスに表示するブロックを使う場合は、VRCOSCのChatBoxで `Programine` モジュールの `Message` イベントをクリップに追加します。
 

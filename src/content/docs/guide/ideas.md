@@ -68,6 +68,6 @@ sidebar: { order: 4 }
 
 実際のレンタル環境で、Builder から次のブロックで送信しました。
 
-![動かしたとき、s1 の race チャンネルへ start を送る](../../../assets/screenshots/relay-send.png)
+![動かしたとき、s1 の race チャンネルへ start を送る](../../../assets/editor/relay-send.webp)
 
 [受信側の作り方と結果の見方](/recipes/relay/)では、合図を変えて反応しなくなるところまで試します。成功したら、上の表からきっかけか出力先を一つだけ変えてみましょう。

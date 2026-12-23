@@ -16,6 +16,10 @@ const sections = [
 
 export default defineConfig({
   site: 'https://docs.craftershub.jp',
+  image: {
+    layout: 'constrained',
+    responsiveStyles: true,
+  },
   integrations: [starlight({
     title: 'Programine Docs',
     defaultLocale: 'root',

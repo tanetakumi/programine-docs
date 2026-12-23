@@ -27,7 +27,7 @@ Velocityは複数のMinecraftサーバーの前段に置くプロキシです。
 
 ## サーバー間移動
 
-![ログイン時に歓迎文を送り、同じプレイヤーを lobby に送るサンプル](../../../assets/screenshots/demo-velocity.png)
+![ログイン時に歓迎文を送り、同じプレイヤーを lobby に送るサンプル](../../../assets/demo/velocity.webp)
 
 [デモのサンプル](/editor/demo/)では、二つの宛先に同じ「イベントプレイヤー」を使います。実際に試す前に、移動先の `lobby` を自分の環境に登録したサーバー名と照合してください。
 

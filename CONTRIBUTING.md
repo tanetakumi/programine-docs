@@ -41,7 +41,16 @@ sidebar: { order: 4 }
 
 ## 画像を扱う
 
-手動の画像は `public/images/` に置き、本文から `![画面の説明](/images/example.png)` の形で参照します。`public/screenshots/` はデモの自動撮影用です。本番の CraftersHub や Programine を撮った画像は `src/assets/screenshots/` にあり、本文から相対パス（例 `../../../assets/screenshots/servers-ready.png`）で参照すると、ビルド時に WebP へ変換されます。アカウント情報やトークン、サーバーの IP アドレスが写っていないことを確認してください。IP は例示用の `203.0.113.10` に置き換えます。
+スクリーンショットや写真は `src/assets/` 以下の種類別フォルダーに置き、本文から相対パス（例 `../../../assets/portal/servers-ready.webp`）で参照します。ビルド時に Astro がレスポンシブ画像（`srcset`）を生成します。
+
+| フォルダー | 入れる画像 |
+| --- | --- |
+| `src/assets/portal/` | CraftersHub のマイページ・管理・公開画面 |
+| `src/assets/editor/` | Programine エディタ・ブロック・作例画面 |
+| `src/assets/demo/` | 公開デモの画面（自動撮影を含む） |
+| `src/assets/apps/` | ゲーム実画面・OBS・わんコメ・VTube Studio・写真など |
+
+画像を追加したら `pnpm images` を実行して、長辺 1280px 以内の WebP に変換してからコミットしてください。SVG 図解は `public/diagrams/` に置き、`/diagrams/example.svg` の形で参照します。アカウント情報やトークン、サーバーの IP アドレスが写っていないことを確認してください。IP は例示用の `203.0.113.10` に置き換えます。
 
 ## 確認する
 

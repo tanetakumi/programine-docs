@@ -6,7 +6,7 @@ sidebar: { order: 2 }
 
 [公開デモを開く](https://programine.craftershub.jp/)と、ログインなしでブロックを試せます。初回は「使い方ガイド」の「はじめる」を押してください。
 
-![Minecraft Paper の初期画面。左からブロックの一覧、作業スペース、コードが並び、右下に使い方ガイドが表示されている](/screenshots/editor.png)
+![Minecraft Paper の初期画面。左からブロックの一覧、作業スペース、コードが並び、右下に使い方ガイドが表示されている](../../../assets/demo/editor.webp)
 
 ## プレイヤーのイベントを置く
 
@@ -20,7 +20,7 @@ sidebar: { order: 2 }
 
 今の作業を残したい場合は先に「保存」を押します。「サーバー」から Minecraft Paper の[サンプルを読み込み](/editor/demo/#完成したサンプルを読む)、赤いブロックを上から順に読んでみましょう。
 
-![一つ目の送信にはイベントプレイヤーが入り、二つ目には全員に送信と書かれている](../../../assets/screenshots/demo-minecraft-paper.png)
+![一つ目の送信にはイベントプレイヤーが入り、二つ目には全員に送信と書かれている](../../../assets/demo/minecraft-paper.webp)
 
 太郎さんが遊んでいるところへ、花さんが参加したとします。
 
