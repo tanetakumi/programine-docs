@@ -17,6 +17,22 @@ import { Image } from 'astro:assets'
 
 <Image src={editorBlocks} alt="Programine のエディタ。左にブロックのカテゴリが並び、作業エリアに「プレイヤーが参加したとき、メッセージ「サーバーへようこそ！」を送信」のブロックが置かれている" />
 
+## 何を作ってみたいですか？
+
+<CardGrid>
+  <LinkCard title="ゲームごとの遊び方を探す" href="/guide/ideas/" description="恐竜の命名式、貨物船の速報、ブラッドムーンの警報など、全15種類の実行先から選ぶ" />
+  <LinkCard title="Bot のレースを実況する" href="/recipes/relay/" description="Builder から Paper に開始の合図を送る。送信・受信のブロックと実際のログを見比べる" />
+</CardGrid>
+
+## 今どこまで進んでいますか？
+
+<CardGrid>
+  <LinkCard title="配信なしで動きを試す" href="/recipes/chat/" description="「昼にして」と「昼にして！」を入力して、結果の違いを見る" />
+  <LinkCard title="友だちと同じゲームに入る" href="/servers/invite/" description="そのまま使える招待文、アドレスとポートの分け方" />
+  <LinkCard title="遊び終わる前に確認する" href="/servers/saves/" description="ブロックの保存、建築前のバックアップ、次回用のセーブを選ぶ" />
+  <LinkCard title="困ったところから調べる" href="/guide/faq/" description="注文できたか分からない、発火しても動かない、保存したのに変わらない" />
+</CardGrid>
+
 ## サーバーを借りて動かすまで
 
 <Steps>
@@ -41,6 +57,8 @@ import { Image } from 'astro:assets'
 
 ## 手を動かして試す
 
+- [Minecraft で「集合」「持ち物」に別々の返事をする](/recipes/meeting/)
+- [Builder を歩かせて、壁があったら知らせる](/minecraft/builder/)
 - [配信せずに、コメントで Minecraft を昼にする](/recipes/chat/)
 - [ギフトが届いたら OBS にお礼を出す](/recipes/gift/)
 - [モデルをクリックして、ゲームの参加者に合図する](/recipes/avatar/)

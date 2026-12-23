@@ -8,6 +8,8 @@ sidebar: { order: 3 }
 
 公開デモでは「設定」→「実行ターゲット」で切り替えます。編集途中なら先に保存しましょう。実際に動かす場合は、使えるサーバーの種類も確認します。ここにあるのはエディタの対応先で、レンタルできるゲームは [CraftersHub の一覧](https://www.craftershub.jp/)で確認してください。
 
+[ゲームを組み合わせて遊ぶアイデア集](/guide/ideas/)では、どんな出来事を合図にできるか、配信やほかのゲームへどうつなぐかを実行先ごとに紹介します。
+
 ## Minecraft の場合
 
 | やりたいこと | 選ぶ実行先 |
@@ -33,7 +35,7 @@ sidebar: { order: 3 }
 | --- | --- |
 | [7 Days to Die](/games/sdtd/) | 特定のチャットにだけ返事をする |
 | [ARK: Survival Ascended](/games/ark-asa/) | サーバーに入ったプレイヤーにあいさつする |
-| [Core Keeper](/games/corekeeper/) | 新しく参加した人だけに案内を送る |
+| [Core Keeper](/games/corekeeper/) | 参加するたびに本人だけに案内を送る |
 | [FiveM](/games/fivem/) | 街に入った人の画面に通知を出す |
 | [Palworld](/games/palworld/) | 夜になったら朝にする |
 | [Rust](/games/rust/) | 参加した人にメッセージを送る |
