@@ -1,40 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 366" font-family="sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" font-family="system-ui, -apple-system, 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif">
   <title>Builder から Paper に合図を送る流れ</title>
   <defs>
-    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
-      <path d="M0 0L6 3L0 6Z" fill="#4b5787"/>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0.8L7.2 4L0 7.2Z" fill="#234fc5"/>
     </marker>
   </defs>
-  <rect width="480" height="366" fill="#f5f7ff"/>
-  <rect x="16" y="14" width="448" height="60" rx="10" fill="#07675e"/>
-  <g font-weight="bold" font-size="19" fill="white">
-    <text x="34" y="51">builder</text>
-    <text x="145" y="51">「動かす」で送信</text>
-  </g>
-  <path d="M240 74V103M240 188V214" fill="none" stroke="#4b5787" stroke-width="3" marker-end="url(#arrow)"/>
-  <g fill="white" stroke="#bcc6ec">
-    <rect x="16" y="109" width="134" height="78" rx="10"/>
-    <rect x="158" y="109" width="164" height="78" rx="10"/>
-    <rect x="330" y="109" width="134" height="78" rx="10"/>
-  </g>
-  <g text-anchor="middle" fill="#283456" font-size="17">
-    <text x="83" y="136">宛先</text>
-    <text x="240" y="136">チャンネル</text>
-    <text x="397" y="136">本文</text>
-  </g>
-  <g font-size="23" text-anchor="middle" font-weight="bold" fill="#414ab5">
-    <text x="83" y="170">s1</text>
-    <text x="240" y="170">race</text>
-    <text x="397" y="170">start</text>
-  </g>
-  <rect x="16" y="220" width="448" height="130" rx="10" fill="#252e5b"/>
-  <g fill="white" font-size="18">
-    <text x="34" y="250" font-weight="bold">s1（Paper）で受信</text>
-    <text x="34" y="280">race と start が両方とも一致する？</text>
-  </g>
-  <path d="M240 294V336" stroke="#8999c9"/>
-  <g text-anchor="middle" font-size="17" font-weight="bold">
-    <text x="128" y="322" fill="#92f5dc">はい → レース開始！</text>
-    <text x="351" y="322" fill="#e5eaff">いいえ → 何もしない</text>
-  </g>
+  <rect width="680" height="220" fill="#ffffff"/>
+
+  <!-- Sender -->
+  <rect x="20" y="44" width="168" height="132" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="20" y="44" width="168" height="34" rx="10" fill="#234fc5"/>
+  <rect x="20" y="66" width="168" height="12" fill="#234fc5"/>
+  <text x="104" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">builder（送信）</text>
+  <text x="104" y="108" text-anchor="middle" font-size="14" font-weight="600" fill="#182230">「動かす」を実行</text>
+  <text x="104" y="132" text-anchor="middle" font-size="12" fill="#526075">宛先 s1 に</text>
+  <text x="104" y="150" text-anchor="middle" font-size="12" fill="#526075">合図を送信</text>
+
+  <!-- Arrow 1 -->
+  <line x1="188" y1="110" x2="228" y2="110" stroke="#234fc5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Payload -->
+  <rect x="234" y="44" width="184" height="132" rx="10" fill="#f1f5fe" stroke="#b9c9f5" stroke-width="1.5"/>
+  <text x="326" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="#234fc5">送信メッセージ</text>
+  <line x1="250" y1="84" x2="402" y2="84" stroke="#cbd8f7" stroke-width="1"/>
+  <text x="254" y="108" font-size="12" fill="#526075">アプリ</text>
+  <text x="398" y="108" text-anchor="end" font-size="13" font-weight="700" fill="#182230">s1</text>
+  <text x="254" y="134" font-size="12" fill="#526075">チャンネル</text>
+  <text x="398" y="134" text-anchor="end" font-size="13" font-weight="700" fill="#182230">race</text>
+  <text x="254" y="160" font-size="12" fill="#526075">本文</text>
+  <text x="398" y="160" text-anchor="end" font-size="13" font-weight="700" fill="#182230">start</text>
+
+  <!-- Arrow 2 -->
+  <line x1="418" y1="110" x2="458" y2="110" stroke="#234fc5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Receiver -->
+  <rect x="464" y="24" width="196" height="172" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="464" y="24" width="196" height="34" rx="10" fill="#182230"/>
+  <rect x="464" y="46" width="196" height="12" fill="#182230"/>
+  <text x="562" y="46" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">s1 / Paper（受信）</text>
+  <text x="562" y="84" text-anchor="middle" font-size="13" font-weight="600" fill="#182230">race かつ start に一致</text>
+  <rect x="480" y="98" width="164" height="36" rx="6" fill="#e8f5ef" stroke="#a7dec3"/>
+  <text x="562" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#166446">一致 → 「レース開始！」</text>
+  <rect x="480" y="144" width="164" height="36" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="562" y="167" text-anchor="middle" font-size="13" fill="#475569">不一致 → 何もしない</text>
 </svg>

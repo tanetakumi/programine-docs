@@ -1,17 +1,37 @@
 :root {
-  --sl-color-accent-low: #1c2452;
-  --sl-color-accent: #586aff;
-  --sl-color-accent-high: #bac6ff;
-}
-:root[data-theme='light'] {
-  --sl-color-accent-low: #e1e8ff;
-  --sl-color-accent: #354bda;
-  --sl-color-accent-high: #203083;
+  --sl-font: system-ui, -apple-system, 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+  --sl-color-accent-low: #172754;
+  --sl-color-accent: #3b6ef0;
+  --sl-color-accent-high: #c2d4ff;
+  --sl-line-height: 1.75;
 }
 
-/* スクリーンショットを本文から区別する */
+:root[data-theme='light'] {
+  --sl-color-accent-low: #edf2ff;
+  --sl-color-accent: #234fc5;
+  --sl-color-accent-high: #17348a;
+  --sl-color-hairline-light: #e2e8f0;
+  --sl-color-hairline: #cbd5e1;
+}
+
+/* 見出しと本文の視認性を整える */
+.sl-markdown-content :is(h2, h3) {
+  letter-spacing: -0.01em;
+}
+
+/* スクリーンショット・図解を本文から明確に区別する */
 .sl-markdown-content img {
-  border: 1px solid var(--sl-color-gray-5);
+  border: 1px solid var(--sl-color-hairline);
   border-radius: 0.5rem;
-  box-shadow: 0 2px 10px rgb(0 0 0 / 0.08);
+  box-shadow: 0 1px 4px rgb(15 23 42 / 0.06);
+}
+
+/* 表の横スクロールと見出しの可読性 */
+.sl-markdown-content table {
+  font-size: 0.9375rem;
+}
+
+.sl-markdown-content th {
+  font-weight: 600;
+  white-space: nowrap;
 }

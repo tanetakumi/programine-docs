@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config'
 import starlight from '@astrojs/starlight'
 
 const repo = 'https://github.com/tanetakumi/programine-docs'
+const site = 'https://docs.craftershub.jp'
 const sections = [
   ['guide', 'はじめに'],
   ['editor', 'エディタとプロジェクト'],
@@ -15,15 +16,25 @@ const sections = [
 ]
 
 export default defineConfig({
-  site: 'https://docs.craftershub.jp',
+  site,
   image: {
     layout: 'constrained',
     responsiveStyles: true,
   },
   integrations: [starlight({
     title: 'Programine Docs',
+    favicon: '/favicon.svg',
+    logo: {
+      src: './src/assets/brand/logo.svg',
+      alt: 'Programine Docs',
+    },
+    lastUpdated: true,
     defaultLocale: 'root',
     locales: { root: { label: '日本語', lang: 'ja' } },
+    head: [
+      { tag: 'meta', attrs: { property: 'og:image', content: `${site}/og.png` } },
+      { tag: 'meta', attrs: { name: 'twitter:image', content: `${site}/og.png` } },
+    ],
     social: [{ icon: 'github', label: 'GitHub', href: repo }],
     editLink: { baseUrl: repo + '/edit/main/' },
     sidebar: sections.map(([directory, label]) => ({

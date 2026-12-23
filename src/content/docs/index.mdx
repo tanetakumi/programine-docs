@@ -1,6 +1,6 @@
 ---
-title: Programine ガイド
-description: ゲームや Bot をブロックで動かすための日本語ドキュメント。公開デモの操作から、外部連携やサーバーの管理まで。
+title: Programine Docs
+description: ゲームや Bot をブロックで動かすための日本語ドキュメント。公開デモの操作、ブロックの基本、外部連携、サーバー管理をまとめています。
 tableOfContents: false
 prev: false
 next: false
@@ -10,59 +10,38 @@ import { LinkCard, CardGrid, LinkButton, Steps } from '@astrojs/starlight/compon
 import editorBlocks from '../../assets/editor/blocks.webp'
 import { Image } from 'astro:assets'
 
-ゲームに参加した人にあいさつする。配信に届いたコメントでワールドを昼にする。Programine では、きっかけと動作をブロックでつないで、こんな仕組みを作れます。
+Programine は、Minecraft や各種ゲームサーバー、Discord・Slack Bot の動作をブラウザ上のブロックで組み立てるツールです。配信コメントへの反応や、ゲーム間の連携をコードを書かずに構築できます。
 
-<LinkButton href="/guide/editor/" icon="right-arrow">はじめてのブロック</LinkButton>{' '}
+<LinkButton href="/guide/editor/" icon="right-arrow">エディタを試す</LinkButton>{' '}
 <LinkButton href="https://programine.craftershub.jp/" variant="secondary" icon="external">公開デモを開く</LinkButton>
 
 <Image src={editorBlocks} alt="Programine のエディタ。左にブロックのカテゴリが並び、作業エリアに「プレイヤーが参加したとき、メッセージ「サーバーへようこそ！」を送信」のブロックが置かれている" />
 
-## 何を作ってみたいですか？
-
-<CardGrid>
-  <LinkCard title="ゲームごとの遊び方を探す" href="/guide/ideas/" description="恐竜の命名式、貨物船の速報、ブラッドムーンの警報など、全15種類の実行先から選ぶ" />
-  <LinkCard title="Bot のレースを実況する" href="/recipes/relay/" description="Builder から Paper に開始の合図を送る。送信・受信のブロックと実際のログを見比べる" />
-</CardGrid>
-
-## 今どこまで進んでいますか？
-
-<CardGrid>
-  <LinkCard title="配信なしで動きを試す" href="/recipes/chat/" description="「昼にして」と「昼にして！」を入力して、結果の違いを見る" />
-  <LinkCard title="友だちと同じゲームに入る" href="/servers/invite/" description="そのまま使える招待文、アドレスとポートの分け方" />
-  <LinkCard title="遊び終わる前に確認する" href="/servers/saves/" description="ブロックの保存、建築前のバックアップ、次回用のセーブを選ぶ" />
-  <LinkCard title="困ったところから調べる" href="/guide/faq/" description="注文できたか分からない、発火しても動かない、保存したのに変わらない" />
-</CardGrid>
-
-## サーバーを借りて動かすまで
+## クイックスタート
 
 <Steps>
 
-1. [CraftersHub でゲームを選んで注文](/servers/rent/)します。数分でサーバーの準備が終わります。
+1. [CraftersHub でゲームを選んで注文](/servers/rent/)します。数分でサーバーの準備が完了します。
 2. マイページの[接続先をゲームに入力](/servers/connect/)して参加します。
-3. 同じ画面の「ブロックツール」で[ブロックを組み、「動かす」](/editor/deploy/)を押すと、すぐにゲームへ反映されます。
-4. 続きから遊びたいときは、終了前に[セーブを残します](/servers/saves/)。
+3. 同じ画面の「ブロックツール」で[ブロックを組み、「動かす」](/editor/deploy/)でサーバーに反映します。
+4. 次回も続きから遊ぶ場合は、終了前に[セーブを残します](/servers/saves/)。
 
 </Steps>
 
-## やりたいことから探す
+## ドキュメント構成
 
 <CardGrid>
-  <LinkCard title="エディタを覚える" href="/editor/demo/" description="画面の見方、サンプルの読み込み、保存と実行" />
-  <LinkCard title="ブロックを組み立てる" href="/blocks/events/" description="イベント、条件分岐、変数、リスト、関数" />
-  <LinkCard title="Minecraft で作る" href="/minecraft/choose/" description="Paper、Vanilla、Bedrock、Builder、Velocity の選び方" />
-  <LinkCard title="ゲームや Bot を選ぶ" href="/guide/games/" description="Discord、Slack、Palworld など、実行先ごとの作例" />
-  <LinkCard title="配信とつなぐ" href="/guide/integrations/" description="わんコメ、OBS、VRChat、VTube Studio、WebHID" />
-  <LinkCard title="サーバーを使う" href="/servers/rent/" description="ゲームの注文、接続、セーブ、復元と公開" />
+  <LinkCard title="はじめに・エディタ" href="/guide/overview/" description="デモと本体の違い、ブロックの組み立て、保存と反映の基本" />
+  <LinkCard title="ブロックと作例" href="/blocks/events/" description="イベント・条件・変数・アプリ間通信の使い方と目的別レシピ" />
+  <LinkCard title="対応ゲーム・Bot" href="/guide/games/" description="Minecraft 各エディション、Discord・Slack、各種ゲームサーバー" />
+  <LinkCard title="外部連携・サーバー管理" href="/guide/integrations/" description="OBS・わんコメ・VTube Studio 連携、招待・セーブ・バックアップ・公開" />
 </CardGrid>
 
-## 手を動かして試す
+## よく参照されるガイド
 
-- [Minecraft で「集合」「持ち物」に別々の返事をする](/recipes/meeting/)
-- [Builder を歩かせて、壁があったら知らせる](/minecraft/builder/)
-- [配信せずに、コメントで Minecraft を昼にする](/recipes/chat/)
-- [ギフトが届いたら OBS にお礼を出す](/recipes/gift/)
-- [モデルをクリックして、ゲームの参加者に合図する](/recipes/avatar/)
+- [コメントで Minecraft を昼にする](/recipes/chat/) — 配信せずにタイムラインで動作を試せる作例
+- [Bot の出発を別のサーバーから実況する](/recipes/relay/) — Builder と Paper をアプリ間通信でつなぐ手順
+- [友だちを招待する・参加できないとき](/servers/invite/) — 接続先の案内文とポート入力、入れないときの切り分け
+- [よくある質問](/guide/faq/) — 注文、IP アドレス、発火、保存・セーブに関するトラブル解決
 
-## 困ったとき・記事を直したいとき
-
-[よくある質問](/guide/faq/)から症状を探せます。作例の追加や手順の訂正は[寄稿ガイド](https://github.com/tanetakumi/programine-docs/blob/main/CONTRIBUTING.md)をご覧ください。
+記事の修正提案や追加方法は [寄稿ガイド](https://github.com/tanetakumi/programine-docs/blob/main/CONTRIBUTING.md) を参照してください。
